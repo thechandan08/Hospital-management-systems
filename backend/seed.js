@@ -22,8 +22,10 @@ async function createUser(name, email, role, password) {
 (async () => {
   await mongoose.connect(cfg.mongoUri);
 
-  const email = (process.env.ADMIN_EMAIL || 'admin@hospital.com').toLowerCase();
-  const password = process.env.ADMIN_PASSWORD || 'Admin@12345!';
+  const email = ( 'kkm.com').toLowerCase();
+  // process.env.ADMIN_EMAIL ||
+  const password =  'Kkm4545@keshav';
+  // process.env.ADMIN_PASSWORD ||
   const problem = validatePassword(password, email);
   if (problem) {
     console.error(`ADMIN_PASSWORD is too weak: ${problem}`);
